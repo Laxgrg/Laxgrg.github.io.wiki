@@ -10,7 +10,7 @@
    2. Career goals
    3. Projects
    4. Social Media
-   5. Favourite Git command 
+  
    
 * Description
 
