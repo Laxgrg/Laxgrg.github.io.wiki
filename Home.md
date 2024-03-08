@@ -8,15 +8,15 @@
 
    1. About Me
    2. Career goals
-   3. Projects
-   4. Social Media
+   3. Favourite Git command
+   4. Contact me
   
    
 * Description
 
 * Installation 
    
-   1. simply visit [**laxgrg**](https://www.laxgrg.github.io)
+   1. No installation required.
 
 * Usage
    1. feel free to reach out through [**email**](glaxmi084@gmail.com)
