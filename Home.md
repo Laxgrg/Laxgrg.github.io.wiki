@@ -10,6 +10,7 @@
    2. Career goals
    3. Favourite Git command
    4. Contact me
+   5. Social Media 
   
    
 * Description
