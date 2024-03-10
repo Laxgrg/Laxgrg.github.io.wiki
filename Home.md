@@ -20,13 +20,13 @@
    1. No installation required.
 
 * Usage
-   1. feel free to reach out through [**email**](glaxmi084@gmail.com)
+   1. feel free to reach out through [**GitHub**](https://github.com/Laxgrg)
 
 * Contributing
    1. looking for a volunteer position in the field of web development.
 
 * Credits
-   1. more info at [**laxgrg github profile**](https://github.com/Laxgrg)
+   1. more info at [**laxgrg GitHub profile**](https://github.com/Laxgrg)
 
 * License
    1. MIT licensed [**here**](https://en.wikipedia.org/wiki/MIT_License)
